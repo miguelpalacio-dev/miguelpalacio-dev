@@ -2,15 +2,15 @@
 
 💻 **Desarrollador Frontend | En formación Fullstack**  
 Apasionado por crear interfaces modernas, funcionales y centradas en el usuario.  
-Actualmente enfocado en fortalecer mis habilidades en **Angular, Tailwind, y TypeScript**,  
-y ampliar mi dominio de **backend con Node.js y bases de datos SQL/NoSQL**.
+Actualmente enfocado en fortalecer mis habilidades en **Angular, Tailwind y TypeScript**,  
+y ampliar mi dominio del **backend con Node.js y bases de datos SQL/NoSQL**.
 
 ---
 
 ## 🚀 Sobre mí
-- 🎯 Me especializo en construir **interfaces limpias, rápidas y responsivas**.
-- 📚 Estoy en constante aprendizaje de **nuevas tecnologías web**.
-- 🤝 Busco colaborar en proyectos de impacto o desarrollo de aplicaciones web completas.
+- 🎯 Me especializo en construir **interfaces limpias, rápidas y responsivas**.  
+- 📚 Estoy en constante aprendizaje de **nuevas tecnologías web**.  
+- 🤝 Busco colaborar en proyectos de impacto o desarrollo de aplicaciones web completas.  
 - ⚡ Me motiva la **innovación, el detalle y la mejora continua**.
 
 ---
@@ -33,20 +33,16 @@ y ampliar mi dominio de **backend con Node.js y bases de datos SQL/NoSQL**.
 
 ---
 
-## 🧩 Proyectos destacados
-
-| Proyecto | Descripción | Tecnologías |
-|-----------|--------------|--------------|
-| 🪴 **Gestor de viveros (PYMES)** | Aplicativo web para control de inventarios, ventas y clientes en viveros. | Angular, Tailwind, Laravel |
-| 🎟️ **Sistema de análisis de ventas de cines** | Dashboard BI con integración de fuentes y visualización de métricas. | Power BI, SQL Server |
-| 📊 **Consolidación de datos de aerolínea** | Estrategia de metadatos y calidad de información para decisiones estratégicas. | Excel, ETL, Metadatos |
+## 🧩 Próximos proyectos
+Actualmente estoy preparando proyectos personales y colaborativos que estarán disponibles pronto aquí en mi perfil.  
+✨ **Pronto podrás ver ejemplos reales de mis desarrollos web, interfaces y dashboards.**
 
 ---
 
 ## 📫 Cómo contactarme
-📧 **Correo:** [miguelpalacio.dev@gmail.com](mailto:miguelpalacio.dev@gmail.com)  
-💼 **LinkedIn:** [linkedin.com/in/miguelpalacio-dev](https://linkedin.com/in/miguelpalacio-dev)  
-🌐 **Portafolio:** *(próximamente...)*  
+📧 **Correo:** [miguelsgap@gmail.com](mailto:miguelsgap@gmail.com)  
+📱 **Teléfono:** [313 435 0427](tel:3134350427)  
+💼 **LinkedIn:** *(en construcción...)*  
 
 ---
 
@@ -56,4 +52,3 @@ y ampliar mi dominio de **backend con Node.js y bases de datos SQL/NoSQL**.
 ---
 
 > 💬 “Cada línea de código es una oportunidad para construir algo mejor.”
-
